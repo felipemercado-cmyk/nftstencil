@@ -1,7 +1,21 @@
 {
-  "name": "nft-minting-service",
+  "name": "app",
   "version": "1.0.0",
-  "dependencies": {
-    "ethers": "^5.7.2"
-  }
+  "description": "Servicio de minting para NFTs de Stencil Limited desplegado en Vercel.",
+  "main": "mint.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felipemercado-cmyk/nftstencil.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/felipemercado-cmyk/nftstencil/issues"
+  },
+  "homepage": "https://github.com/felipemercado-cmyk/nftstencil#readme"
 }
